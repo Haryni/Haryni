@@ -49,23 +49,7 @@ I thrive at the intersection of creativity, logic, and impact — whether it's w
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 🧠 LeetCode Journey
-
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/haryni9tWgWJ?theme=dark&font=Fira%20Code&ext=contest" alt="LeetCode Stats" />
-</p>
-
-## 🏅 LeetCode Badges
-
-<p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-50%20Days%20Badge-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode 50 Days Badge" />
-  <img src="https://img.shields.io/badge/LeetCode-100%20Days%20Badge-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode 100 Days Badge" />
-  <img src="https://img.shields.io/badge/LeetCode-50%20Days%20Badge-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode 50 Days Badge" />
-  <img src="https://img.shields.io/badge/LeetCode-Data%20Navigator-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode Data Navigator Badge" />
-  <img src="https://img.shields.io/badge/LeetCode-Achievement%20Badge-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode Achievement Badge" />
-</p>
-
-### Achievements
+## 🏅 Achievements
 
 - Smart India Hackathon 2024 Winner
 - Best Student in Co-curricular and Extra-curricular Activities for the Academic Year 2023-2024
