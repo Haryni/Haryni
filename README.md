@@ -100,98 +100,57 @@ class Haryni:
 
 ## 📁 Selected Work
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<table style="border-radius:16px;border:1.5px solid #D6478B;background-color:#2b0f1d;padding:6px">
-<tr><td>
+<img src="https://img.shields.io/badge/PROJECT%20%2301-D6478B?style=for-the-badge"/>
 
 ### 🌱 Mindful AI
 A browser extension nudging people away from using AI for tiny, unnecessary tasks — shrinking everyday carbon footprints.
 
 `Browser Extension` `Sustainability` `JavaScript`
 
-</td></tr>
-</table>
+<br/>
 
-</td>
-<td width="50%" valign="top">
-
-<table style="border-radius:16px;border:1.5px solid #D6478B;background-color:#2b0f1d;padding:6px">
-<tr><td>
+<img src="https://img.shields.io/badge/PROJECT%20%2302-D6478B?style=for-the-badge"/>
 
 ### ♻️ Green Guardians
 A community-level waste management app connecting neighborhoods to smarter, cleaner disposal for real civic impact.
 
 `React Native` `Django` `PostgreSQL`
 
-</td></tr>
-</table>
+<br/>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<table style="border-radius:16px;border:1.5px solid #D6478B;background-color:#2b0f1d;padding:6px">
-<tr><td>
+<img src="https://img.shields.io/badge/PROJECT%20%2303-D6478B?style=for-the-badge"/>
 
 ### 🔥 Forest Fire Predictor
 An ML model trained to anticipate forest fire risk ahead of time, helping response teams act before flames spread.
 
 `Keras` `PyTorch` `TensorFlow`
 
-</td></tr>
-</table>
+<br/>
 
-</td>
-<td width="50%" valign="top">
-
-<table style="border-radius:16px;border:1.5px solid #D6478B;background-color:#2b0f1d;padding:6px">
-<tr><td>
+<img src="https://img.shields.io/badge/PROJECT%20%2304-D6478B?style=for-the-badge"/>
 
 ### 🛠️ P&ID Analyzer
 A computer-vision tool that reads piping & instrumentation diagrams and automatically classifies engineering components.
 
 `OpenCV` `Python` `Computer Vision`
 
-</td></tr>
-</table>
+<br/>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<table style="border-radius:16px;border:1.5px solid #D6478B;background-color:#2b0f1d;padding:6px">
-<tr><td>
+<img src="https://img.shields.io/badge/PROJECT%20%2305-D6478B?style=for-the-badge"/>
 
 ### 🏅 Student Activity Point Calculator
 A lightweight web app to track and calculate student activity points automatically, cutting manual paperwork.
 
 `HTML` `CSS` `JavaScript` `Flask` `SQLite`
 
-</td></tr>
-</table>
+<br/>
 
-</td>
-<td width="50%" valign="top">
-
-<table style="border-radius:16px;border:1.5px solid #D6478B;background-color:#2b0f1d;padding:6px">
-<tr><td>
+<img src="https://img.shields.io/badge/MORE-D6478B?style=for-the-badge"/>
 
 ### ✨ More on the way
 Explore the full breakdown of every build, with live demos and write-ups, on my portfolio.
 
 [**View all projects →**](https://haryni.vercel.app/#projects)
-
-</td></tr>
-</table>
-
-</td>
-</tr>
-</table>
 
 <br/>
 
@@ -223,14 +182,9 @@ Explore the full breakdown of every build, with live demos and write-ups, on my 
 
 ## 🏆 Beyond the Code
 
-<table>
-<tr>
-<td width="34%" valign="top">
+<img src="https://img.shields.io/badge/ACHIEVEMENTS-D6478B?style=for-the-badge"/>
 
-<table style="border-radius:16px;border:1.5px solid #D6478B;background-color:#2b0f1d;padding:6px">
-<tr><td>
-
-### 🏆 Achievements
+### 🏆 
 - Smart India Hackathon 2024 — **Winner**
 - HackVotrix 2025 — **Winner**
 - Kumaraguru Yugam 2024 — Paper Presentation **Winner**
@@ -238,38 +192,21 @@ Explore the full breakdown of every build, with live demos and write-ups, on my 
 - Academic Excellence — 2024–25
 - GATE DA 2026 — **Cleared**
 
-</td></tr>
-</table>
+<br/>
 
-</td>
-<td width="33%" valign="top">
+<img src="https://img.shields.io/badge/PUBLICATIONS-D6478B?style=for-the-badge"/>
 
-<table style="border-radius:16px;border:1.5px solid #D6478B;background-color:#2b0f1d;padding:6px">
-<tr><td>
-
-### 📄 Publications
+### 📄
 - IEEE Xplore ICCCNT — *AI-Driven Education*
 - IEEE Xplore ICCCNT — *Emotional Intelligence in AI*
 
-</td></tr>
-</table>
+<br/>
 
-</td>
-<td width="33%" valign="top">
+<img src="https://img.shields.io/badge/LEADERSHIP-D6478B?style=for-the-badge"/>
 
-<table style="border-radius:16px;border:1.5px solid #D6478B;background-color:#2b0f1d;padding:6px">
-<tr><td>
-
-### 🌸 Leadership
+### 🌸
 - Secretary — IELTS Club
 - Joint Secretary — Coding Club
-
-</td></tr>
-</table>
-
-</td>
-</tr>
-</table>
 
 <br/>
 
