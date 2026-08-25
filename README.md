@@ -1,18 +1,24 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Hi%2C%20I%20am%20Haryni&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%26%20Machine%20Learning%20Enthusiast&descAlignY=55&descSize=16" width="100%"/>
+# Hi, I'm Haryni 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=D6478B&center=true&vCenter=true&width=600&lines=Yes+she+can+code+%5E_%5E;B.Tech+AI+%26+Data+Science+%40+KEC;Building+AI-powered+solutions;One+commit+(and+coffee)+at+a+time" alt="Typing SVG" />
+### Full-Stack Developer & Machine Learning Enthusiast
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=D6478B&center=true&vCenter=true&width=600&lines=Yes+she+can+code+%5E_%5E;B.Tech+AI+%26+Data+Science+%40+KEC;Building+AI-powered+solutions;One+commit+(and+coffee)+at+a+time" alt="Typing SVG" style="border-radius:10px" />
 
 <br/>
 
-<a href="https://haryni.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-haryni.vercel.app-D6478B?style=flat-square&logo=vercel&logoColor=white" /></a>
-<a href="https://github.com/Haryni"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github" /></a>
-<a href="https://www.linkedin.com/in/haryni-a-s-2b75b1324/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="https://leetcode.com/u/haryni9tWgWJ/"><img src="https://img.shields.io/badge/LeetCode-300%2B%20Solved-FFA116?style=flat-square&logo=leetcode&logoColor=white" /></a>
-<a href="mailto:haryni13@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
+<a href="https://haryni.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-haryni.vercel.app-D6478B?style=flat&logo=vercel&logoColor=white" /></a>
+<a href="https://github.com/Haryni"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github" /></a>
+<a href="https://www.linkedin.com/in/haryni-a-s-2b75b1324/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
+<a href="https://leetcode.com/u/haryni9tWgWJ/"><img src="https://img.shields.io/badge/LeetCode-300%2B%20Solved-FFA116?style=flat&logo=leetcode&logoColor=white" /></a>
+<a href="mailto:haryni13@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-D14836?style=flat&logo=gmail&logoColor=white" /></a>
 
 </div>
+
+<br/>
+
+<p align="center">· · ·</p>
 
 <br/>
 
@@ -40,55 +46,63 @@ class Haryni:
 
 <br/>
 
+<p align="center">· · ·</p>
+
+<br/>
+
 ## 🛠️ Tech Stack
 
 <div align="center">
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
 **Frameworks & Runtime**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 
 **ML / Data Tools**
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
+![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
 
 **Databases & Tools**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 </div>
 
 <br/>
 
+<p align="center">· · ·</p>
+
+<br/>
+
 ## 📁 Selected Work
 
-<table>
+<table style="border-radius:12px;overflow:hidden">
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" style="border-radius:12px;border:1px solid #30363d;padding:16px">
 
 ### 🌱 Mindful AI
 A browser extension nudging people away from using AI for tiny, unnecessary tasks — shrinking everyday carbon footprints.
@@ -96,7 +110,7 @@ A browser extension nudging people away from using AI for tiny, unnecessary task
 `Browser Extension` `Sustainability` `JavaScript`
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" style="border-radius:12px;border:1px solid #30363d;padding:16px">
 
 ### ♻️ Green Guardians
 A community-level waste management app connecting neighborhoods to smarter, cleaner disposal for real civic impact.
@@ -106,7 +120,7 @@ A community-level waste management app connecting neighborhoods to smarter, clea
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" style="border-radius:12px;border:1px solid #30363d;padding:16px">
 
 ### 🔥 Forest Fire Predictor
 An ML model trained to anticipate forest fire risk ahead of time, helping response teams act before flames spread.
@@ -114,7 +128,7 @@ An ML model trained to anticipate forest fire risk ahead of time, helping respon
 `Keras` `PyTorch` `TensorFlow`
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" style="border-radius:12px;border:1px solid #30363d;padding:16px">
 
 ### 🛠️ P&ID Analyzer
 A computer-vision tool that reads piping & instrumentation diagrams and automatically classifies engineering components.
@@ -124,7 +138,7 @@ A computer-vision tool that reads piping & instrumentation diagrams and automati
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" style="border-radius:12px;border:1px solid #30363d;padding:16px">
 
 ### 🏅 Student Activity Point Calculator
 A lightweight web app to track and calculate student activity points automatically, cutting manual paperwork.
@@ -132,7 +146,7 @@ A lightweight web app to track and calculate student activity points automatical
 `HTML` `CSS` `JavaScript` `Flask` `SQLite`
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" style="border-radius:12px;border:1px solid #30363d;padding:16px">
 
 ### ✨ More on the way
 Explore the full breakdown of every build, with live demos and write-ups, on my portfolio.
@@ -145,6 +159,10 @@ Explore the full breakdown of every build, with live demos and write-ups, on my 
 
 <br/>
 
+<p align="center">· · ·</p>
+
+<br/>
+
 ## 📊 Live Metrics
 
 <div align="center">
@@ -153,16 +171,20 @@ Explore the full breakdown of every build, with live demos and write-ups, on my 
 
 ![GitHub contributions](https://ghchart.rshah.org/D6478B/Haryni)
 
-<img src="https://github-readme-stats.vercel.app/api?username=Haryni&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=D6478B&icon_color=D6478B&text_color=c9d1d9" height="165"/>
-<img src="https://streak-stats.demolab.com?user=Haryni&theme=radical&hide_border=true&background=0D1117&ring=D6478B&fire=D6478B&currStreakLabel=D6478B" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Haryni&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=D6478B&icon_color=D6478B&text_color=c9d1d9" height="165" style="border-radius:12px"/>
+<img src="https://streak-stats.demolab.com?user=Haryni&theme=radical&hide_border=true&background=0D1117&ring=D6478B&fire=D6478B&currStreakLabel=D6478B" height="165" style="border-radius:12px"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Haryni&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=D6478B&text_color=c9d1d9" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Haryni&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=D6478B&text_color=c9d1d9" height="165" style="border-radius:12px"/>
 
 ### </> LeetCode
 
-<img src="https://leetcard.jacoblin.cool/haryni9tWgWJ?theme=dark&font=Fira%20Code&ext=heatmap" height="165"/>
+<img src="https://leetcard.jacoblin.cool/haryni9tWgWJ?theme=dark&font=Fira%20Code&ext=heatmap" height="165" style="border-radius:12px"/>
 
 </div>
+
+<br/>
+
+<p align="center">· · ·</p>
 
 <br/>
 
@@ -170,7 +192,7 @@ Explore the full breakdown of every build, with live demos and write-ups, on my 
 
 <table>
 <tr>
-<td width="34%" valign="top">
+<td width="34%" valign="top" style="border-radius:12px;border:1px solid #30363d;padding:16px">
 
 ### 🏆 Achievements
 - Smart India Hackathon 2024 — **Winner**
@@ -181,14 +203,14 @@ Explore the full breakdown of every build, with live demos and write-ups, on my 
 - GATE DA 2026 — **Cleared**
 
 </td>
-<td width="33%" valign="top">
+<td width="33%" valign="top" style="border-radius:12px;border:1px solid #30363d;padding:16px">
 
 ### 📄 Publications
 - IEEE Xplore ICCCNT — *AI-Driven Education*
 - IEEE Xplore ICCCNT — *Emotional Intelligence in AI*
 
 </td>
-<td width="33%" valign="top">
+<td width="33%" valign="top" style="border-radius:12px;border:1px solid #30363d;padding:16px">
 
 ### 🌸 Leadership
 - Secretary — IELTS Club
@@ -200,17 +222,21 @@ Explore the full breakdown of every build, with live demos and write-ups, on my 
 
 <br/>
 
+<p align="center">· · ·</p>
+
+<br/>
+
 ## 📬 Let's Connect
 
 <div align="center">
 
 Open to collaborations, internships, and good ideas over coffee ☕
 
-<a href="https://github.com/Haryni"><img src="https://img.shields.io/badge/GitHub-Open%20Source%20Portfolio-181717?style=flat-square&logo=github&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/haryni-a-s-2b75b1324/"><img src="https://img.shields.io/badge/LinkedIn-Career%20%26%20Collab-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="https://leetcode.com/u/haryni9tWgWJ/"><img src="https://img.shields.io/badge/LeetCode-300%2B%20Solved%20Nodes-FFA116?style=flat-square&logo=leetcode&logoColor=white" /></a>
-<a href="mailto:haryni13@gmail.com"><img src="https://img.shields.io/badge/Email-Direct%20Message-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
-<a href="https://haryni.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-haryni.vercel.app-D6478B?style=flat-square&logo=vercel&logoColor=white" /></a>
+<a href="https://github.com/Haryni"><img src="https://img.shields.io/badge/GitHub-Open%20Source%20Portfolio-181717?style=flat&logo=github&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/haryni-a-s-2b75b1324/"><img src="https://img.shields.io/badge/LinkedIn-Career%20%26%20Collab-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
+<a href="https://leetcode.com/u/haryni9tWgWJ/"><img src="https://img.shields.io/badge/LeetCode-300%2B%20Solved%20Nodes-FFA116?style=flat&logo=leetcode&logoColor=white" /></a>
+<a href="mailto:haryni13@gmail.com"><img src="https://img.shields.io/badge/Email-Direct%20Message-D14836?style=flat&logo=gmail&logoColor=white" /></a>
+<a href="https://haryni.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-haryni.vercel.app-D6478B?style=flat&logo=vercel&logoColor=white" /></a>
 
 <br/><br/>
 
@@ -220,6 +246,8 @@ Open to collaborations, internships, and good ideas over coffee ☕
 
 made with ♥ & lots of coffee
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+<br/>
+
+<div style="height:6px;width:100%;background:linear-gradient(90deg,#6a0dad,#d6478b,#f5a623);border-radius:12px"></div>
 
 </div>
