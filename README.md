@@ -154,7 +154,7 @@ Explore the full breakdown of every build, with live demos and write-ups, on my 
 ![GitHub contributions](https://ghchart.rshah.org/D6478B/Haryni)
 
 <img src="https://github-readme-stats.vercel.app/api?username=Haryni&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=D6478B&icon_color=D6478B&text_color=c9d1d9" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Haryni&theme=radical&hide_border=true&background=0D1117&ring=D6478B&fire=D6478B&currStreakLabel=D6478B" height="165"/>
+<img src="https://streak-stats.demolab.com?user=Haryni&theme=radical&hide_border=true&background=0D1117&ring=D6478B&fire=D6478B&currStreakLabel=D6478B" height="165"/>
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Haryni&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=D6478B&text_color=c9d1d9" height="165"/>
 
